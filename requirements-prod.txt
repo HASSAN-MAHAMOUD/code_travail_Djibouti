@@ -1,0 +1,8 @@
+# Image Docker : uniquement ce qu'il faut pour faire tourner l'application
+numpy
+scikit-learn
+snowballstemmer
+fastapi
+uvicorn
+streamlit
+pydantic

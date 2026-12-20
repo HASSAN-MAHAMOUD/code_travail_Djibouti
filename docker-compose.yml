@@ -1,0 +1,33 @@
+# Lancer : docker compose up --build
+# API : http://localhost:8000/docs      Interface : http://localhost:8501
+services:
+  api:
+    build:
+      context: .
+      args:
+        WITH_EMBEDDINGS: "0"
+    ports:
+      - "8000:8000"
+    environment:
+      - LLM_PROVIDER=${LLM_PROVIDER:-aucun}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - LLM_MODEL=${LLM_MODEL:-}
+      - LOG_QUESTIONS=${LOG_QUESTIONS:-1}
+      - JOURNAL_DIR=/app/journal
+    volumes:
+      - ./journal:/app/journal
+
+  ui:
+    build:
+      context: .
+    command: ["streamlit", "run", "app/interface.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    healthcheck:
+      disable: true   # le test de santé de l'image vise l'API, pas l'interface
+    depends_on:
+      - api

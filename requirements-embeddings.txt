@@ -1,0 +1,2 @@
+# Optionnel : moteurs "embeddings" et "hybride_embeddings" (télécharge torch, plusieurs centaines de Mo)
+sentence-transformers

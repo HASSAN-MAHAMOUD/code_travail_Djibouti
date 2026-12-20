@@ -1,0 +1,11 @@
+# Installation complète pour travailler sur le projet : pip install -r requirements.txt
+numpy
+pandas
+scikit-learn
+snowballstemmer
+pdfplumber
+pypdf
+fastapi
+uvicorn
+streamlit
+pydantic

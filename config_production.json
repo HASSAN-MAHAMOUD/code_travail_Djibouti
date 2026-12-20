@@ -1,0 +1,6 @@
+{
+  "moteur": "bm25_racines_couverture",
+  "seuil": 0.21,
+  "fournisseur": "aucun",
+  "k": 5
+}
