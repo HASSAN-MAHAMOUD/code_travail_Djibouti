@@ -1,0 +1,4 @@
+Exemple de ce que produit "python -m src.evaluation".
+ATTENTION : ces chiffres viennent de l'ECHANTILLON de 22 articles et de 46 questions d'exemple.
+Ils ne disent RIEN sur le vrai Code du travail. Ne les mettez pas dans votre rapport.
+Vos vrais resultats seront ecrits dans le dossier resultats/ apres avoir lance le benchmark.

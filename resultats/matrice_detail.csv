@@ -1,0 +1,51 @@
+﻿id,question,type,jeu,article_attendu,rang_recherche,article_en_tete,confiance,decision,issue_recherche,issue_lecture,mode
+r01,À quel âge peut-on commencer à travailler à Djibouti ?,normale,reglage,5,6,,0.183,Refus,Faux refus (question du sujet refusée),Sans objet (refus),refus_seuil
+r02,Quel est l'âge minimum pour être embauché ?,reformulee,reglage,5,1,5,0.42,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r03,Quelle est la durée du préavis pour un cadre qui démissionne ?,normale,reglage,56,1,56,0.316,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r04,Combien de temps de préavis doit respecter un ouvrier payé au mois ?,reformulee,reglage,56,1,56,0.409,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r05,Un contrat à durée déterminée peut-il dépasser 12 mois ?,normale,reglage,11,1,11,0.405,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r06,Quelle est la durée légale du travail par semaine ?,normale,reglage,84,1,84,0.478,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r07,Combien d'heures supplémentaires l'employeur peut-il imposer par semaine ?,normale,reglage,86,1,86,0.444,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r08,Quel jour a lieu le repos hebdomadaire ?,normale,reglage,97,1,97,0.535,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r09,Combien de jours de congé payé acquiert-on par mois de travail ?,normale,reglage,99,1,99,0.493,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r10,Le congé payé peut-il être pris en plusieurs fois ?,reformulee,reglage,104,9,103,0.264,Mauvais article,Bon article non fourni (rang > 3 ou absent),Lecture fidèle,extractif
+r11,Jusqu'à quel âge le travail de nuit est-il interdit ?,normale,reglage,94,1,94,0.409,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r12,Un jeune de moins de 18 ans peut-il travailler la nuit ?,reformulee,reglage,94,2,96,0.434,Mauvais article,Bon article au rang 2 ou 3,Lecture fidèle,extractif
+r13,Quel document l'employeur doit-il remettre au moment du paiement du salaire ?,normale,reglage,149,1,149,0.38,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r14,Que doit contenir le certificat de travail ?,normale,reglage,65,1,65,0.288,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r15,Que se passe-t-il si un contrat ne respecte pas les règles du CDD ?,reformulee,reglage,15,4,218,0.308,Mauvais article,Bon article non fourni (rang > 3 ou absent),Lecture fidèle,extractif
+r16,Un salarié peut-il démissionner sans donner de raison ?,normale,reglage,47,1,47,0.26,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r17,Une grève rompt-elle le contrat de travail ?,normale,reglage,188,1,188,0.538,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r18,À partir de combien de salariés faut-il des délégués du personnel ?,normale,reglage,226,3,225,0.66,Mauvais article,Bon article au rang 2 ou 3,Lecture fidèle,extractif
+r19,Qui doit autoriser le licenciement d'un délégué du personnel ?,normale,reglage,247,1,247,0.619,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r20,Quelle est la durée maximale d'une convention collective ?,normale,reglage,255,4,295,0.526,Mauvais article,Bon article non fourni (rang > 3 ou absent),Lecture fidèle,extractif
+r21,Combien de temps dure le congé de maternité ?,normale,reglage,113,1,113,0.383,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r22,Combien de temps par jour une mère dispose-t-elle pour allaiter pendant le travail ?,reformulee,reglage,116,1,116,0.295,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r23,Qu'est-ce qu'un contrat de travail ?,normale,reglage,7,,15,0.828,Mauvais article,Bon article non fourni (rang > 3 ou absent),Lecture fidèle,extractif
+r24,Quelle amende encourt un employeur qui ne respecte pas le repos de la femme enceinte ?,normale,reglage,289,1,289,0.315,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r25,L'employeur doit-il informer l'inspecteur du travail en cas de licenciement collectif ?,normale,reglage,206,1,206,0.546,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+r26,Quelle est la capitale de l'Éthiopie ?,hors_sujet,reglage,,,,0.0,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+r27,Comment faire un gâteau au chocolat ?,hors_sujet,reglage,,,,0.102,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+r28,Quel est le taux de change du dollar en franc Djibouti ?,hors_sujet,reglage,,,,0.159,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+r29,Qui a gagné la dernière Coupe d'Afrique des nations de football ?,hors_sujet,reglage,,,,0.058,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+r30,Comment réparer le moteur d'une voiture ?,hors_sujet,reglage,,,,0.158,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+t01,Quelle est la durée de la période d'essai pour un cadre en CDI ?,normale,test,18,1,18,0.536,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t02,Combien de temps dure l'essai d'un employé payé au mois ?,reformulee,test,18,1,18,0.494,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t03,Le contrat d'essai peut-il être rompu sans préavis ?,normale,test,21,1,21,0.344,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t04,Quelle indemnité doit payer celui qui rompt un CDI sans respecter le préavis ?,normale,test,58,1,58,0.308,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t05,Quels sont des exemples de fautes lourdes ?,normale,test,59,1,59,0.294,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t06,Peut-on rompre un CDD avant la fin du contrat ?,reformulee,test,46,7,253,0.314,Mauvais article,Bon article non fourni (rang > 3 ou absent),Lecture fidèle,extractif
+t07,Quelles heures sont considérées comme du travail de nuit ?,normale,test,95,1,95,0.665,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t08,Le travail des enfants est-il interdit à Djibouti ?,normale,test,108;5,1,108,0.506,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t09,Dans quels cas un salarié peut-il obtenir une autorisation d'absence sans solde ?,normale,test,101,3,,0.179,Refus,Faux refus (question du sujet refusée),Sans objet (refus),refus_seuil
+t10,Qui représente les salariés dans une entreprise ?,reformulee,test,225,1,225,0.592,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t11,Les jours fériés sont-ils payés ?,normale,test,98,1,98,0.558,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t12,Dans quel délai l'employeur doit-il déclarer un accident du travail ?,normale,test,135,1,135,0.511,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t13,Une femme enceinte peut-elle quitter son emploi sans préavis ?,reformulee,test,113,2,111,0.272,Mauvais article,Bon article au rang 2 ou 3,Lecture fidèle,extractif
+t14,Quel organisme paie le salaire pendant le congé de maternité ?,reformulee,test,42,2,113,0.386,Mauvais article,Bon article au rang 2 ou 3,Lecture fidèle,extractif
+t15,Comment un syndicat obtient-il son existence légale ?,normale,test,215,1,215,0.222,Bon article en tête,Bon article au rang 1,Lecture fidèle,extractif
+t16,Quel temps fera-t-il demain à Djibouti ?,hors_sujet,test,,,,0.153,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+t17,Comment créer un site web ?,hors_sujet,test,,,,0.147,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+t18,Qui est le président de la République française ?,hors_sujet,test,,,288,0.301,Mauvais article,Hors sujet répondu à tort,Lecture fidèle,extractif
+t19,Quelle est la distance entre Djibouti et Nairobi ?,hors_sujet,test,,,,0.0,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil
+t20,Comment apprendre l'anglais rapidement ?,hors_sujet,test,,,,0.0,Refus,Hors sujet refusé (correct),Sans objet (refus),refus_seuil

@@ -1,0 +1,41 @@
+id,question,article_attendu,type,jeu
+v01,Combien de temps dure l'autorisation de travail d'un étranger ?,27,normale,validation
+v02,À quoi sert la période d'essai ?,16,reformulee,validation
+v03,Dans quel délai l'employeur doit-il notifier un licenciement pour motif personnel ?,49,normale,validation
+v04,Combien de temps un salarié licencié pour motif économique garde-t-il sa priorité d'embauche ?,53,normale,validation
+v05,"Pendant le préavis, ai-je du temps libre pour chercher un autre emploi ?",57,reformulee,validation
+v06,À partir de quel âge peut-on devenir apprenti ?,71,normale,validation
+v07,Combien de jours à l'avance le salarié doit-il connaître la date de ses congés ?,103,normale,validation
+v08,À partir de combien de travailleurs un comité d'hygiène et de sécurité est-il obligatoire ?,126,normale,validation
+v09,Combien de fois par an le comité d'hygiène et de sécurité doit-il se réunir ?,129,normale,validation
+v10,Mon patron a-t-il le droit de me mettre une amende ?,144,reformulee,validation
+v11,À quelle fréquence le salaire doit-il être payé ?,146,normale,validation
+v12,"Si j'ai signé « pour solde de tout compte », est-ce que je perds mes droits ?",150,reformulee,validation
+v13,Dans quel délai peut-on faire appel d'un jugement du tribunal du travail ?,172,normale,validation
+v14,Qu'est-ce qu'un différend collectif ?,176,normale,validation
+v15,Qu'est-ce qu'un lock-out ?,190,normale,validation
+v16,Quelle est la durée du mandat des délégués du personnel ?,238,normale,validation
+v17,Les délégués du personnel rencontrent-ils l'employeur régulièrement ?,242,reformulee,validation
+v18,À partir de combien de salariés le règlement intérieur est-il obligatoire ?,271,normale,validation
+v19,Combien de temps peut durer un contrat d'intérim dans une même entreprise ?,40,normale,validation
+v20,Qui est considéré comme une personne handicapée ?,118,reformulee,validation
+v21,Un apprenti peut-il travailler dans un bar ou un hôtel ?,70,reformulee,validation
+v22,Quand doit-on payer le salaire mensuel après la fin du mois ?,147,reformulee,validation
+v23,Quel délai faut-il respecter avant de notifier un licenciement économique ?,51,normale,validation
+v24,Le CDD s'arrête-t-il automatiquement quand le terme est atteint ?,45,reformulee,validation
+v25,Quels sont les secteurs interdits aux jeunes travailleurs ?,110,normale,validation
+v26,Qu'est-ce qu'un tâcheron ?,79,normale,validation
+v27,Faut-il déclarer la fermeture d'une entreprise à l'Inspecteur du Travail ?,207,normale,validation
+v28,De quoi le Tribunal du Travail est-il compétent ?,162,normale,validation
+v29,Combien de délégués du personnel élit-on dans une entreprise de trente salariés ?,230,normale,validation
+v30,Une salariée enceinte peut-elle être licenciée ?,114,reformulee,validation
+v31,Qui a gagné la dernière Coupe du monde de football ?,,hors_sujet,validation
+v32,Comment installer Python sur Windows ?,,hors_sujet,validation
+v33,Quel temps fera-t-il demain à Tadjourah ?,,hors_sujet,validation
+v34,Quel est le meilleur restaurant de Balbala ?,,hors_sujet,validation
+v35,Comment calculer l'impôt sur le revenu en France ?,,hors_sujet,validation
+v36,Quelles sont les règles du code de la route à Djibouti ?,,hors_sujet,validation
+v37,Comment divorcer à Djibouti ?,,hors_sujet,validation
+v38,Quel est le prix d'un billet d'avion pour Paris ?,,hors_sujet,validation
+v39,Quelle est la population de Djibouti ?,,hors_sujet,validation
+v40,Comment devenir footballeur professionnel ?,,hors_sujet,validation

@@ -1,0 +1,45 @@
+id,question,article_attendu,type,jeu
+w01,L'engagement à l'essai doit-il être constaté par écrit ?,17,normale,validation2
+w02,Les heures supplémentaires d'un salarié à temps partiel sont-elles limitées ?,23,normale,validation2
+w03,C'est à qui de demander le visa du contrat d'un travailleur étranger ?,30,reformulee,validation2
+w04,Le contrat de travail d'un étranger doit-il être écrit ?,25,normale,validation2
+w05,Une agence privée d'emploi doit-elle déclarer son existence au ministère ?,34,normale,validation2
+w06,Peut-on envoyer un intérimaire remplacer des grévistes ?,36,reformulee,validation2
+w07,Que devient le salarié à la fin de son congé de maladie ?,44,normale,validation2
+w08,L'employeur doit-il prévenir l'Inspecteur du Travail avant un licenciement économique ?,50,normale,validation2
+w09,Comment un ancien salarié est-il prévenu d'un poste qui se libère ?,54,reformulee,validation2
+w10,Un salarié peut-il demander à changer son contrat de travail ?,63,normale,validation2
+w11,Un contrat d'apprentissage doit-il être écrit ?,68,normale,validation2
+w12,Peut-on arrêter un apprentissage sans l'accord de l'inspecteur ?,74,reformulee,validation2
+w13,Qui fixe la durée et l'horaire du travail dans l'entreprise ?,83,normale,validation2
+w14,Comment sont payées les heures supplémentaires ?,88,normale,validation2
+w15,Combien de jours de permission a-t-on pour son mariage ?,100,normale,validation2
+w16,Mon employeur peut-il me payer mes congés au lieu de me les faire prendre ?,106,reformulee,validation2
+w17,Quel est le montant minimal de l'allocation de congé ?,107,normale,validation2
+w18,Peut-on boire de l'alcool dans l'entreprise ?,123,reformulee,validation2
+w19,Combien d'heures par an les membres du comité d'hygiène et de sécurité peuvent-ils y consacrer ?,130,normale,validation2
+w20,Un salarié doit-il passer une visite médicale après son embauche ?,133,normale,validation2
+w21,Un homme et une femme doivent-ils toucher le même salaire pour le même travail ?,137,reformulee,validation2
+w22,Mon patron peut-il me payer en nature plutôt qu'en argent ?,145,reformulee,validation2
+w23,Le paiement du salaire doit-il être prouvé par un document signé ?,148,normale,validation2
+w24,Combien de temps a-t-on pour réclamer un salaire impayé ?,156,normale,validation2
+w25,Quelle est la durée du mandat des assesseurs du tribunal du travail ?,164,normale,validation2
+w26,Que peut faire le tribunal du travail dans un cas d'urgence ?,174,normale,validation2
+w27,"En cas d'échec de la conciliation, sous quel délai le différend va-t-il à l'arbitrage ?",180,normale,validation2
+w28,Les plaintes faites à l'inspecteur du travail restent-elles secrètes ?,194,reformulee,validation2
+w29,Comment se déroule le vote pour élire les délégués du personnel ?,236,normale,validation2
+w30,Que risque l'employeur qui licencie un délégué du personnel sans autorisation ?,252,reformulee,validation2
+w31,Une convention collective peut-elle changer les règles sur l'embauche et le licenciement ?,259,normale,validation2
+w32,Quelle est la mission de la Commission nationale paritaire des conventions collectives et des salaires ?,280,normale,validation2
+w33,Quel est le salaire d'un footballeur professionnel ?,,hors_sujet,validation2
+w34,Comment rédiger un bon CV ?,,hors_sujet,validation2
+w35,Quelle est la durée légale du travail en France ?,,hors_sujet,validation2
+w36,Comment créer une entreprise à Djibouti ?,,hors_sujet,validation2
+w37,Quel est le prix du carburant ?,,hors_sujet,validation2
+w38,Comment fonctionne la sécurité sociale pour les étudiants ?,,hors_sujet,validation2
+w39,Quelle peine risque-t-on pour un vol ?,,hors_sujet,validation2
+w40,Comment obtenir un passeport ?,,hors_sujet,validation2
+w41,Quand commence le Ramadan cette année ?,,hors_sujet,validation2
+w42,Comment apprendre l'anglais rapidement ?,,hors_sujet,validation2
+w43,Quel est le plus grand port d'Afrique ?,,hors_sujet,validation2
+w44,À quel âge peut-on partir à la retraite en Belgique ?,,hors_sujet,validation2

@@ -1,8 +1,5 @@
 .env
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
+*.env
 journal/*.jsonl
-# Le PDF source n'est pas versionné : chacun le télécharge (voir README)
-data/raw/*.pdf
+__pycache__/
+.streamlit/secrets.toml

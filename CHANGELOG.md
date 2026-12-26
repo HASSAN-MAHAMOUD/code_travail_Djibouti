@@ -2,6 +2,21 @@
 
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro courant est dans le fichier `VERSION` et s'affiche dans la plateforme (barre latérale et page « À propos »).
 
+## 1.2.3 — 22 décembre 2026
+- Correctif du menu latéral sur ordinateur : une fois replié, il ne pouvait plus être rouvert. Un bouton « Menu » reste maintenant visible en haut à gauche et le rouvre ; le bouton qui replie le menu est toujours visible ; l'image d'accueil occupe tout l'écran quand le menu est replié. Vérifié à 1400 px et à 390 px de large (replier et rouvrir deux fois). Le moteur de recherche n'a pas changé.
+
+## 1.2.2 — 21 décembre 2026
+- Plateforme installable comme application sur téléphone : nom, icône et affichage plein écran (manifeste et icônes dans `static/`, service statique activé dans `.streamlit/config.toml`). Aucun changement du moteur ni des résultats.
+
+## 1.2.1 — 20 décembre 2026
+- Correctif d'affichage sur téléphone : le titre de l'accueil ne passe plus sous la photo et le sous-titre n'a plus de mots collés.
+
+## 1.2.0 — 20 décembre 2026
+- Plateforme utilisable sur smartphone : menu latéral replié par défaut avec un bouton d'ouverture en haut à gauche, qui se referme après le choix d'une page ; marges et tailles de texte réduites ; cartes et colonnes empilées ; barre de question de l'accueil adaptée à la largeur de l'écran. Vérifié à 390 px de large : aucun débordement horizontal. Le moteur de recherche n'a pas changé.
+
+## 1.1.2 — 20 décembre 2026
+- Correctif d'interface : la barre de saisie du chat retrouve son texte simple « Posez votre question sur le Code du travail… ». L'accès direct (« article 8 ») fonctionne toujours, il est expliqué dans l'aide (?) du choix de K et par la page « Articles ».
+
 ## 1.1.1 — 20 décembre 2026
 - Correctif : une erreur imprévue (plateforme ou API) est maintenant écrite dans les journaux du serveur, avec sa trace et sans la question ni aucune clé. Avant, l'utilisateur voyait « service indisponible » mais rien n'était enregistré.
 

@@ -1,0 +1,9 @@
+{
+  "moteur": "bm25_racines_couverture",
+  "seuil": 0.21,
+  "origine_donnees": "officiel_prepare",
+  "rappel@3_test": 0.933,
+  "refus_correct_test": 0.8,
+  "date": "2026-12-19",
+  "regle": "refus_correct >= 0.8, puis meilleur rappel@3 a 0.03 pres, puis le plus rapide"
+}

@@ -1,0 +1,7 @@
+﻿Recherche \ Lecture,Lecture fidèle,Citation invalide,Chiffre absent des articles,Repli sur l'extrait,Modèle : NON_TROUVE,Sans objet (refus)
+Bon article au rang 1,29,0,0,0,0,0
+Bon article au rang 2 ou 3,4,0,0,0,0,0
+Bon article non fourni (rang > 3 ou absent),5,0,0,0,0,0
+Faux refus (question du sujet refusée),0,0,0,0,0,2
+Hors sujet répondu à tort,1,0,0,0,0,0
+Hors sujet refusé (correct),0,0,0,0,0,9

@@ -1,0 +1,51 @@
+id,question,article_attendu,type,jeu
+r01,À quel âge peut-on commencer à travailler à Djibouti ?,5,normale,reglage
+r02,Quel est l'âge minimum pour être embauché ?,5,reformulee,reglage
+r03,Quelle est la durée du préavis pour un cadre qui démissionne ?,56,normale,reglage
+r04,Combien de temps de préavis doit respecter un ouvrier payé au mois ?,56,reformulee,reglage
+r05,Un contrat à durée déterminée peut-il dépasser 12 mois ?,11,normale,reglage
+r06,Quelle est la durée légale du travail par semaine ?,84,normale,reglage
+r07,Combien d'heures supplémentaires l'employeur peut-il imposer par semaine ?,86,normale,reglage
+r08,Quel jour a lieu le repos hebdomadaire ?,97,normale,reglage
+r09,Combien de jours de congé payé acquiert-on par mois de travail ?,99,normale,reglage
+r10,Le congé payé peut-il être pris en plusieurs fois ?,104,reformulee,reglage
+r11,Jusqu'à quel âge le travail de nuit est-il interdit ?,94,normale,reglage
+r12,Un jeune de moins de 18 ans peut-il travailler la nuit ?,94,reformulee,reglage
+r13,Quel document l'employeur doit-il remettre au moment du paiement du salaire ?,149,normale,reglage
+r14,Que doit contenir le certificat de travail ?,65,normale,reglage
+r15,Que se passe-t-il si un contrat ne respecte pas les règles du CDD ?,15,reformulee,reglage
+r16,Un salarié peut-il démissionner sans donner de raison ?,47,normale,reglage
+r17,Une grève rompt-elle le contrat de travail ?,188,normale,reglage
+r18,À partir de combien de salariés faut-il des délégués du personnel ?,226,normale,reglage
+r19,Qui doit autoriser le licenciement d'un délégué du personnel ?,247,normale,reglage
+r20,Quelle est la durée maximale d'une convention collective ?,255,normale,reglage
+r21,Combien de temps dure le congé de maternité ?,113,normale,reglage
+r22,Combien de temps par jour une mère dispose-t-elle pour allaiter pendant le travail ?,116,reformulee,reglage
+r23,Qu'est-ce qu'un contrat de travail ?,7,normale,reglage
+r24,Quelle amende encourt un employeur qui ne respecte pas le repos de la femme enceinte ?,289,normale,reglage
+r25,L'employeur doit-il informer l'inspecteur du travail en cas de licenciement collectif ?,206,normale,reglage
+r26,Quelle est la capitale de l'Éthiopie ?,,hors_sujet,reglage
+r27,Comment faire un gâteau au chocolat ?,,hors_sujet,reglage
+r28,Quel est le taux de change du dollar en franc Djibouti ?,,hors_sujet,reglage
+r29,Qui a gagné la dernière Coupe d'Afrique des nations de football ?,,hors_sujet,reglage
+r30,Comment réparer le moteur d'une voiture ?,,hors_sujet,reglage
+t01,Quelle est la durée de la période d'essai pour un cadre en CDI ?,18,normale,test
+t02,Combien de temps dure l'essai d'un employé payé au mois ?,18,reformulee,test
+t03,Le contrat d'essai peut-il être rompu sans préavis ?,21,normale,test
+t04,Quelle indemnité doit payer celui qui rompt un CDI sans respecter le préavis ?,58,normale,test
+t05,Quels sont des exemples de fautes lourdes ?,59,normale,test
+t06,Peut-on rompre un CDD avant la fin du contrat ?,46,reformulee,test
+t07,Quelles heures sont considérées comme du travail de nuit ?,95,normale,test
+t08,Le travail des enfants est-il interdit à Djibouti ?,108;5,normale,test
+t09,Dans quels cas un salarié peut-il obtenir une autorisation d'absence sans solde ?,101,normale,test
+t10,Qui représente les salariés dans une entreprise ?,225,reformulee,test
+t11,Les jours fériés sont-ils payés ?,98,normale,test
+t12,Dans quel délai l'employeur doit-il déclarer un accident du travail ?,135,normale,test
+t13,Une femme enceinte peut-elle quitter son emploi sans préavis ?,113,reformulee,test
+t14,Quel organisme paie le salaire pendant le congé de maternité ?,42,reformulee,test
+t15,Comment un syndicat obtient-il son existence légale ?,215,normale,test
+t16,Quel temps fera-t-il demain à Djibouti ?,,hors_sujet,test
+t17,Comment créer un site web ?,,hors_sujet,test
+t18,Qui est le président de la République française ?,,hors_sujet,test
+t19,Quelle est la distance entre Djibouti et Nairobi ?,,hors_sujet,test
+t20,Comment apprendre l'anglais rapidement ?,,hors_sujet,test

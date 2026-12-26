@@ -1,0 +1,16 @@
+{
+  "name": "Assistant Code du travail de Djibouti",
+  "short_name": "Code du travail",
+  "description": "Retrouve les articles du Code du travail de Djibouti. Projet étudiant non officiel : information, pas un conseil juridique.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#15395B",
+  "theme_color": "#15395B",
+  "icons": [
+    {"src": "/app/static/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/app/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
